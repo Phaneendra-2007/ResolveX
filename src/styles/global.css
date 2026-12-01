@@ -20,3 +20,29 @@ td{font-size:12px}
 .demo-role{font-size:10px}
 .demo-role>span{font-size:8px}
 @media(max-width:600px){.page-header p{font-size:12px}.shortcut small{display:block;font-size:10px}.shortcut b{font-size:11px}.table-footer{font-size:10px}.filter-select select,.compact-select{font-size:11px}}
+
+/* Reference inspired: stronger navy and orange with larger, clearer type. */
+:root{font-size:16px;color:#172c5e;background:#f4f5fb;--orange:#e65c17;--blue:#1c3473;--ink:#172c5e;--muted:#6f7891;--line:#e2e5ef;--panel:#fff}
+body{font-size:15px;background:#f4f5fb;color:#172c5e}
+.topbar,.nav-rail{background:#fff}
+.brand{font-size:22px}
+.workspace-switch,.profile-copy b,.nav-item{font-size:14px}
+.nav-heading,.eyebrow{font-size:11px}
+.nav-item{font-weight:600;height:44px}
+.main-content{padding:28px 40px 52px}
+.page-header h1{font-size:32px;font-weight:800;color:#172c5e}
+.page-header p,.muted{font-size:14px}
+.button{font-size:13px;padding:10px 15px}
+.stat-value{font-size:27px;font-weight:800;color:#172c5e}
+.stat-label{font-size:12px}
+.panel-heading h2,.panel h3{font-size:16px;font-weight:800;color:#172c5e}
+th,td{font-size:11px}
+.case-title{font-size:12px}
+.panel,.stat-card{border-color:#e5e7f0;box-shadow:0 3px 12px #172c5e0b}
+.button.primary,.status-action{background:#e65c17;border-color:#e65c17}
+.button.primary:hover{background:#cc4c10}
+.nav-item.active{background:#fff0e7;color:#d85012}
+.nav-item.active .nav-dot{background:#ffe0ca;color:#d85012}
+.icon-button:hover{background:#f0f2fa;color:#172c5e}
+:focus-visible{outline:3px solid #e65c1766;outline-offset:2px}
+@media(max-width:700px){.main-content{padding:20px 17px 36px}.page-header h1{font-size:27px}}
